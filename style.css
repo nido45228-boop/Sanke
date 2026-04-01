@@ -1,0 +1,48 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+#gameBoard {
+    display: grid;
+    grid-template-rows: repeat(30, 1fr);
+    grid-template-columns: repeat(30, 1fr);
+    width: 600px;
+    height: 600px;
+    border: 2px solid #333;
+    background-color: #c8e6c9; /* Light green background */
+}
+
+.grid-cell {
+    width: 20px;
+    height: 20px;
+}
+
+.snake {
+    background-color: #424242; /* Dark grey snake */
+    border: 1px solid #fff;
+}
+
+.food {
+    background-color: #f44336; /* Red food */
+    border-radius: 50%;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+#score {
+    font-size: 20px;
+    font-weight: bold;
+}
